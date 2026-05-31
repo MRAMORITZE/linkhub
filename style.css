@@ -1,0 +1,11 @@
+.card{
+background-color: lightblu;
+wight: 350px;
+height: 350px;
+}
+
+img{
+    widht: 100px;
+    height:100px;
+    border-radius:50%;
+}
